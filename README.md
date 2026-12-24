@@ -14,9 +14,17 @@ I work mainly with **Python, Flask, JavaScript, React and Node.js**, and I lead 
 - **[Abinaya Store](https://github.com/Smily-Theo/abinayastore)** — Live e-commerce storefront. [Visit site](https://abinayastores-dgl.vercel.app)
 - **[The Impossible Case](https://github.com/Smily-Theo/impossible-case-theo)** — Interactive detective mystery game. [Play it](https://impossible-case-theo.vercel.app)
 
-## 🛠️ Tech I use
+## 🛠️ Technologies & Tools
 
-Python · Flask · JavaScript · TypeScript · React · Node.js · Express · SQLite · HTML · CSS · Leaflet
+![My Skills](https://skillicons.dev/icons?i=python,js,ts,react,nodejs,express,flask,html,css,sqlite,git,vscode)
+
+### 🤖 AI Tools I Use
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Stitch AI](https://img.shields.io/badge/Stitch%20AI-34A853?style=for-the-badge&logo=google&logoColor=white)
 
 ## 🌱 Currently
 
