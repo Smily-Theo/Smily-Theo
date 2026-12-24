@@ -9,8 +9,8 @@ I work mainly with **Python, Flask, JavaScript, React and Node.js**, and I lead 
 - **[Blood Connect](https://github.com/Smily-Theo/blood-connect)** — Full-stack blood donor–hospital matching platform for Tamil Nadu with role-based dashboards and secure JWT authentication.
 - **[PATHWISE](https://github.com/Smily-Theo/pathwise)** — Disaster-response routing system with Dijkstra routing, SOS alerts, live hazard maps and triage dashboards.
 - **[Code Quest](https://github.com/Smily-Theo/code-quest)** — Gamified Python learning platform with XP, levels, badges and leaderboards. [Live demo](https://code-quest-3.onrender.com)
-- **[Food Saver AI](https://github.com/Smily-Theo/food-saver-ai)** — Food-waste reduction web app built with React and Express. [Live demo](https://food-saver-ai.vercel.app)
-- **[Abinaya Store](https://github.com/Smily-Theo/abinayastore)** — Live e-commerce storefront. [Visit site](https://abinaya-store.vercel.app)
+- **[Food Saver AI](https://github.com/Smily-Theo/food-saver-ai)** — Food-waste reduction web app built with React and Express. [Live demo](https://food-saver-ai-lyart.vercel.app)
+- **[Abinaya Store](https://github.com/Smily-Theo/abinayastore)** — Live e-commerce storefront.
 - **[The Impossible Case](https://github.com/Smily-Theo/impossible-case-theo)** — Interactive detective mystery game. [Play it](https://impossible-case-theo.vercel.app)
 
 ## 🛠️ Tech I use
