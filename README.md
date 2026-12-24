@@ -10,7 +10,7 @@ I work mainly with **Python, Flask, JavaScript, React and Node.js**, and I lead 
 - **[PATHWISE](https://github.com/Smily-Theo/pathwise)** — Disaster-response routing system with Dijkstra routing, SOS alerts, live hazard maps and triage dashboards.
 - **[Code Quest](https://github.com/Smily-Theo/code-quest)** — Gamified Python learning platform with XP, levels, badges and leaderboards. [Live demo](https://code-quest-3.onrender.com)
 - **[Food Saver AI](https://github.com/Smily-Theo/food-saver-ai)** — Food-waste reduction web app built with React and Express. [Live demo](https://food-saver-ai-lyart.vercel.app)
-- **[Abinaya Store](https://github.com/Smily-Theo/abinayastore)** — Live e-commerce storefront.
+- **[Abinaya Store](https://github.com/Smily-Theo/abinayastore)** — Live e-commerce storefront. [Visit site](https://abinayastores-dgl.vercel.app)
 - **[The Impossible Case](https://github.com/Smily-Theo/impossible-case-theo)** — Interactive detective mystery game. [Play it](https://impossible-case-theo.vercel.app)
 
 ## 🛠️ Tech I use
