@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Theo A 👋
 
-<!--
-**Smily-Theo/Smily-Theo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at **PSNA College of Engineering and Technology, Dindigul**, building software that solves real-world problems.
 
-Here are some ideas to get you started:
+I work mainly with **Python, Flask, JavaScript, React and Node.js**, and I lead **Team HERZEL** in hackathons. My recent work includes a Python Programming internship at CodSoft and projects across civic tech, healthcare, disaster response and education.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured projects
+
+- **[Blood Connect](https://github.com/Smily-Theo/blood-connect)** — Full-stack blood donor–hospital matching platform for Tamil Nadu with role-based dashboards and secure JWT authentication.
+- **[PATHWISE](https://github.com/Smily-Theo/pathwise)** — Disaster-response routing system with Dijkstra routing, SOS alerts, live hazard maps and triage dashboards.
+- **[Code Quest](https://github.com/Smily-Theo/code-quest)** — Gamified Python learning platform with XP, levels, badges and leaderboards. [Live demo](https://code-quest-3.onrender.com)
+- **[Food Saver AI](https://github.com/Smily-Theo/food-saver-ai)** — Food-waste reduction web app built with React and Express. [Live demo](https://food-saver-ai.vercel.app)
+- **[Abinaya Store](https://github.com/Smily-Theo/abinayastore)** — Live e-commerce storefront. [Visit site](https://abinaya-store.vercel.app)
+- **[The Impossible Case](https://github.com/Smily-Theo/impossible-case-theo)** — Interactive detective mystery game. [Play it](https://impossible-case-theo.vercel.app)
+
+## 🛠️ Tech I use
+
+Python · Flask · JavaScript · TypeScript · React · Node.js · Express · SQLite · HTML · CSS · Leaflet
+
+## 🌱 Currently
+
+- Deepening my full-stack and AI skills by building and shipping projects
+- Open to internships, hackathon collaborations and connecting with developers and mentors
+
+## 📫 Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/theo0609
