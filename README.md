@@ -6,31 +6,26 @@ I work mainly with **Python, Flask, JavaScript, React and Node.js**, and I lead 
 
 ## 🚀 Featured projects
 
-- **[SkyRoute Intelligence](https://github.com/Smily-Theo/skyRoute)** — Flying-car route planner and vertiport network simulator for Tamil Nadu: compare road vs eVTOL itineraries and score candidate takeoff/landing sites. [Live demo](https://skyroute-web.vercel.app)
-- **[Blood Connect](https://github.com/Smily-Theo/blood-connect)** — Full-stack blood donor–hospital matching platform for Tamil Nadu with role-based dashboards and secure JWT authentication. [Live demo](https://bloodconnect-82zz.onrender.com/)
-- **[PATHWISE](https://github.com/Smily-Theo/pathwise)** — Disaster-response routing system with Dijkstra routing, SOS alerts, live hazard maps and triage dashboards. [Live demo](https://protocol-3-2.onrender.com/)
-- **[Code Quest](https://github.com/Smily-Theo/code-quest)** — Gamified Python learning platform with XP, levels, badges and leaderboards. [Live demo](https://code-quest-3.onrender.com)
-- **[Food Saver AI](https://github.com/Smily-Theo/food-saver-ai)** — Food-waste reduction web app built with React and Express. [Live demo](https://food-saver-ai-lyart.vercel.app)
-- **[Abinaya Store](https://github.com/Smily-Theo/abinayastore)** — Live e-commerce storefront. [Visit site](https://abinayastores-dgl.vercel.app)
-- **[The Impossible Case](https://github.com/Smily-Theo/impossible-case-theo)** — Interactive detective mystery game. [Play it](https://impossible-case-theo.vercel.app)
+- **[SkyRoute Intelligence](https://github.com/Smily-Theo/skyRoute)** — Flying-car route planner and vertiport network simulator for Tamil Nadu: compare road, air and multimodal journeys, see route-risk scores and simulate citywide traffic. [Live demo](https://skyroute-frontend.onrender.com)
+- **[Blood Connect](https://github.com/Smily-Theo/bloodConnect)** — Connects patients who urgently need blood with nearby verified donors, hospitals and blood banks through location-aware matching. [Live demo](https://bloodconnect-1.onrender.com)
+- **[PATHWISE](https://github.com/Smily-Theo/pathwise)** — accessible walking navigation that ranks routes by comfort and accessibility — stair-free paths, quieter streets, shaded sections. [Live demo](https://protocol-3-2.onrender.com/)
+- **[Code Quest](https://github.com/Smily-Theo/codeQuest)** — Gamified coding-practice platform with levels, streaks and XP to make daily problem solving fun. [Live demo](https://codequest-frontend-uq3p.onrender.com)
+- **[Civix](https://github.com/Smily-Theo/civix)** — Civic issue-reporting platform for raising, tracking and resolving local public problems.
+- **[Smart Attendance](https://github.com/Smily-Theo/smartAttendance)** — Face-recognition attendance system that marks students present from a classroom camera.
+- **[Heritage Explorer](https://github.com/Smily-Theo/heritage-explorer)** — Interactive guide to heritage sites with maps, stories and visitor information.
+- **[StudySync](https://github.com/Smily-Theo/studySync)** — Collaborative study planner for sharing notes, scheduling sessions and tracking goals with friends.
 
-## 🛠️ Technologies & Tools
+## 🏆 Hackathons
 
-![My Skills](https://skillicons.dev/icons?i=python,js,ts,react,nodejs,express,flask,html,css,sqlite,git,vscode)
+Team HERZEL builds fast under pressure — from civic-tech and healthcare tools to accessible navigation, we ship working demos and clear stories in hours, not weeks.
 
-### 🤖 AI Tools I Use
+## 🛠️ Skills
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
-![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Stitch AI](https://img.shields.io/badge/Stitch%20AI-34A853?style=for-the-badge&logo=google&logoColor=white)
+**Languages:** Python, JavaScript, HTML, CSS, SQL
+**Frameworks & tools:** Flask, React, Node.js, Express, Leaflet, Git, GitHub, Render
+**Interests:** Web development, routing algorithms, maps and location-based services, UI/UX
 
-## 🌱 Currently
+## 📫 Connect
 
-- Deepening my full-stack and AI skills by building and shipping projects
-- Open to internships, hackathon collaborations and connecting with developers and mentors
-
-## 📫 Connect with me
-
-- LinkedIn: https://www.linkedin.com/in/theo0609
+- GitHub: [@Smily-Theo](https://github.com/Smily-Theo)
+- LinkedIn: [Theo A](https://www.linkedin.com/in/theo-a)
