@@ -24,4 +24,4 @@ Team HERZEL builds fast under pressure — from civic-tech and healthcare tools 
 ## 📫 Connect
 
 - GitHub: [@Smily-Theo](https://github.com/Smily-Theo)
-- LinkedIn: [Theo A](https://www.linkedin.com/in/theo-a)
+- LinkedIn: [Theo A](https://www.linkedin.com/in/theo0609)
